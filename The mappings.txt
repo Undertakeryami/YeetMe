@@ -1,0 +1,66 @@
+These are the mappings or the syntax i am thinking for my programming language
+I would be brain storming here, thinking about cool but weird ideas, since my main goal is to understand how a language works which we take it for granted/
+
+// these are the outline for my program, a very simple start, yeah but lets see :see 
+declaring a variable would be something like
+
+suckin <name> as <expression>
+this is for declaring a variable
+
+and now moving onto like
+
+#printing variable 
+
+showthem <expression> (where expression is of the varibale we declred denotes the variable name)
+#For looping something like
+
+#conditional looping
+
+Until meet (condition){
+    #our program
+}
+
+<looping variable> met her (start, end, loopjump){
+    #program
+}
+
+take in <expression>
+
+
+
+so usually these, things like
+
+
+suckin <name> as <expression> is same as
+int <name> = <expression>;
+
+
+showthem <expression> is same as
+
+std::cout<< <expression> 
+
+also like 
+until <expression> meet(consition){
+    #program is like
+}
+
+while(conditions) {
+    //program
+}
+
+take in <expression>
+as we can write as 
+
+std::cin>> <expression>;
+
+
+<looping variable> met her (star, end, jump){
+    #program 
+}
+as 
+
+for(int <looping variable> = start, end, <looping variable> = <looping variable> + jump){
+    #program
+}
+
+
